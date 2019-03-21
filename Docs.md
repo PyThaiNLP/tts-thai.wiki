@@ -18,3 +18,5 @@
 - voiceless เสียงไม่ก้องหรือเสียงเปิดกว้าง
 
 ที่มา : http://kru-p-tor.blogspot.com/2015/09/cen2103.html
+
+หน้า 24 https://www.cp.eng.chula.ac.th/~boonserm/publication/ThaiASR_kt2005.pdf
